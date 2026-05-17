@@ -1,0 +1,93 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  overflow:hidden;
+  min-height:100vh;
+  background:linear-gradient(135deg,#fce7f3,#ddd6fe);
+  position:relative;
+}
+
+.opening{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  position:relative;
+  z-index:2;
+}
+
+.card{
+  background:rgba(255,255,255,0.85);
+  backdrop-filter:blur(12px);
+  padding:35px 25px;
+  border-radius:28px;
+  text-align:center;
+  box-shadow:0 15px 35px rgba(0,0,0,.12);
+  max-width:350px;
+  width:100%;
+}
+
+.card h1{
+  font-size:2rem;
+  color:#7c3aed;
+  margin-bottom:12px;
+}
+
+.card p{
+  color:#555;
+  font-size:0.95rem;
+  line-height:1.6;
+  margin-bottom:22px;
+}
+
+.card button{
+  background:linear-gradient(135deg,#ec4899,#8b5cf6);
+  color:#fff;
+  border:none;
+  padding:14px 28px;
+  border-radius:999px;
+  font-size:1rem;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 8px 20px rgba(139,92,246,.35);
+  transition:.3s;
+}
+
+.card button:hover,
+.card button:active{
+  transform:scale(1.08);
+}
+
+.float-item{
+  position:absolute;
+  bottom:-60px;
+  animation:floatUp linear forwards;
+  opacity:.8;
+}
+
+@keyframes floatUp{
+  from{
+    transform:translateY(0);
+    opacity:0.9;
+  }
+  to{
+    transform:translateY(-120vh);
+    opacity:0;
+  }
+}
+
+@media(max-width:480px){
+  .card h1{
+    font-size:1.7rem;
+  }
+
+  .card{
+    padding:28px 20px;
+  }
+}
